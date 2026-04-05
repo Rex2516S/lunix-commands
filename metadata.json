@@ -1,0 +1,5 @@
+{
+  "name": "Linux Command Reference",
+  "description": "A comprehensive guide to Linux commands with search, categorization, and examples. Ready to be deployed to Cloudflare Pages.",
+  "requestFramePermissions": []
+}
